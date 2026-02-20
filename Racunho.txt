@@ -1,0 +1,7 @@
+nest g controller NomeController – Cria uma nova rota
+nest g service NomeService
+nest g module NomeModule
+
+IO
+npm install @nestjs/websockets @nestjs/platform-socket.io socket.io
+nest g gateway chat
